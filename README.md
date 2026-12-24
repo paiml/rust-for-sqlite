@@ -120,7 +120,7 @@ cargo run -p fscrawl -- summary
 
 2. Clone this repository:
    ```bash
-   git clone https://github.com/alfredodeza/rust-for-sqlite.git
+   git clone https://github.com/paiml/rust-for-sqlite.git
    cd rust-for-sqlite
    ```
 
@@ -159,6 +159,6 @@ cargo run -p fscrawl -- summary
 
 **Coursera Courses**
 
-- [Rust for Data Engineering Specialization](https://www.coursera.org/specializations/rust-for-data-engineering)
+- [Rust for Data Engineering Specialization](https://www.coursera.org/specializations/rust)
 - [MLOps Machine Learning Operations Specialization](https://www.coursera.org/specializations/mlops-machine-learning-duke)
 - [Linux and Bash for Data Engineering](https://www.coursera.org/learn/linux-and-bash-for-data-engineering-duke)
